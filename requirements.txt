@@ -1,0 +1,15 @@
+# Python Orchestrator — Requirements
+# No external dependencies required.
+# All functionality uses Python standard library:
+#   urllib.request  — HTTP client for Ollama API
+#   subprocess      — claude CLI subagent spawning
+#   json            — API payload serialization
+#   pathlib         — Cross-platform path handling
+#   argparse        — CLI argument parsing
+#   ast             — Python syntax validation
+#   re              — Trigger pattern matching
+#   dataclasses     — Structured data types
+#   datetime        — Document timestamps
+#   shutil          — which() for CLI detection
+#   time            — Inference timing
+#   sys             — Exit codes, stdin/stdout
